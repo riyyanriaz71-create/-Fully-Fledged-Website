@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Checkout</title>
+  <style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f3f3;
+  display: grid;
+  justify-content: center;
+}
+
+/* Success Message */
+#successMsg {
+  display: none;
+  background: #22c55e;
+  color: #fff;
+  padding: 15px;
+  text-align: center;
+  font-size: 16px;
+}
+
+/* Checkout Card */
+.checkout-wrapper {
+  width: 420px;
+  background: #fff;
+  padding: 20px;
+  margin: 30px;
+  border-radius: 10px;
+}
+
+/* Headings */
+h2 {
+  margin: 18px 0 10px;
+  font-size: 18px;
+}
+
+/* Inputs */
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+/* Shipping box */
+.box {
+  border: 1px solid #ccc;
+  padding: 14px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+/* Payment options */
+.payment-option {
+  border: 1px solid #ccc;
+  padding: 14px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  cursor: pointer;
+}
+
+.payment-option input {
+  accent-color: black;
+}
+
+.payment-option:has(input:checked) {
+  border-color: black;
+  background: #f9f9f9;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 15px;
+  background: black;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .checkout-wrapper {
+    width: 100%;
+    margin: 0;
+    border-radius: 0;
+  }
+}
+
+
+  </style>
+</head>
+<body>
+
+<!-- Success Message -->
+<div id="successMsg">
+  ✅ Your order has been successfully subscribed
+</div>
+
+<div class="checkout-wrapper">
+
+  <h2>Delivery</h2>
+
+  <select>
+    <option>Pakistan</option>
+    <option>India</option>
+    <option>Dubai</option>
+    <option>USA</option>
+  </select>
+
+  <div class="row">
+    <input type="text" placeholder="First name">
+    <input type="text" placeholder="Last name">
+  </div>
+
+  <input type="text" placeholder="Address">
+  <input type="text" placeholder="Apartment, suite, etc. (optional)">
+
+  <div class="row">
+    <input type="text" placeholder="City">
+    <input type="text" placeholder="Postal code (optional)">
+  </div>
+
+  <input type="text" placeholder="Phone">
+
+  <h2>Shipping method</h2>
+  <div class="box">
+    Standard
+    <span>Rs 200.00</span>
+  </div>
+
+  <h2>Payment</h2>
+
+
+<input type="text"placeholder=" Pay via Card / Wallet">
+<input type="text"placeholder="     Cash on Delivery (COD)">
+<input type="text"placeholder="     Bank Deposit">
+
+  
+  <button onclick="payNow()">Pay now</button>
+
+</div>
+
+<script>
+    function payNow() {
+  const msg = document.getElementById("successMsg");
+  msg.style.display = "block";
+
+  window.scrollTo({
+    top: 0,
+    behavior: "smooth"
+  });
+}
+
+</script>
+</body>
+</html>

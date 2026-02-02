@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Categories</title>
+  <style>
+    
+ .main {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            background-color: black;
+            padding: 15px 0;
+            /* margin-top: 0%; */
+            margin-left: 29%;
+        }
+        .main a {
+            color: white;
+            text-decoration: none;
+          
+        }
+        .main a:hover {
+          color: gold;
+        }
+        
+.container {
+  display: flex;
+  margin-top: ;
+}
+
+
+.container img{
+   width: 170px;
+            height: 170px;
+    
+}
+.b2{
+    display: grid;
+    justify-content: center;
+  width: 25%;
+  height: 30%;
+  background: #ececec;
+  /* padding: 20px; */
+  /* position: sticky; */
+   margin-top: 0%;
+}
+.b2{
+  background-color: #000000;
+}
+.b2 {
+   /* margin-top: 0%;  */
+}
+.b2 h1{
+  color: #ffffff;
+}
+.b2 a h3{
+  color: #ffffff;
+} 
+.b2 a{
+  text-decoration: none;
+}
+.b3 h1{
+  background-color: #000000;
+  color: #ffffff;
+  padding:20px;
+}
+.b2 h3{
+  margin: 15px 0;
+  color: #000000;
+  display: flex;
+justify-content: center
+}
+.b2 a :hover{
+color: gold;
+}
+
+/* Large Laptop 1440px */
+@media (max-width:1440px){
+  .b2{
+    width: 25%;
+  }
+}
+
+/* Laptop 1024px */
+@media (max-width:1024px){
+  .b2{
+    width: 30%;
+  }
+}
+
+/* Tablet 758px */
+@media (max-width:758px){
+  .b2{
+    width: 35%;
+  }
+}
+
+/* Mobile Large 425px */
+@media (max-width:425px){
+  .container{
+    flex-direction: column;
+  }
+  .b2{
+    width: 100%;
+    text-align: center;
+  }
+}
+
+/* Medium Mobile 375px */
+@media (max-width:375px){
+  .b2 h3{
+    font-size: 16px;
+  }
+}
+
+/* Small Mobile 320px */
+@media (max-width:320px){
+  .b2 h3{
+    font-size: 14px;
+  }
+}
+
+
+.b3 {
+    display: grid;
+  /* background: #ececec; */
+    margin-left: 70px;
+    justify-content: center;
+   /* top: 0;
+    position: sticky  ; */
+} 
+
+/* b4 b5 */
+.b4{
+    margin-left: 85px;
+    margin-top: 6%;
+}
+
+.b5 a{
+  margin-left:  160px;
+  text-decoration: none;
+  color: #000000;
+}
+
+.b5 a:hover{
+  color:gold;
+}
+
+/* b6 b7 */
+.b6{
+    margin-left: 85px;
+    margin-top: 6%;
+    
+}
+
+.b7 a{
+  margin-left:  160px;
+   text-decoration: none;
+  color: #000000;
+}
+.b7 a:hover{
+  color:gold;
+}
+
+/* b8 b9 */
+.b8{
+    margin-left: 85px;
+    margin-top: 6%;
+}
+
+.b9 a{
+  margin-left:  160px;
+  text-decoration: none;
+  color: #000000;
+}
+.b9 a:hover{
+  color:gold;
+}
+.data h1{
+  background-color: #000000;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  margin-left: 10%;
+}
+.data h1:hover{
+color: gold;
+}
+
+* --- BRANDS PAGE FINAL RESPONSIVE FIX --- */
+
+@media (max-width: 768px) {
+    /* 1. Navbar Fix (Jo 29% margin tha use khatam kiya) */
+    .main {
+        margin-left: 0 !important;
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    /* 2. Container ko column mein badla */
+    .container {
+        flex-direction: column !important;
+    }
+
+    /* 3. Sidebar (Categories) Fix */
+    .b2 {
+        width: 100% !important;
+        height: auto !important;
+        padding-bottom: 20px;
+    }
+    
+    .b2 img {
+        margin: 0 auto;
+        display: block;
+    }
+
+    /* 4. Brands List Fix (Margins khatam kiye) */
+    .b3 {
+        margin-left: 0 !important;
+        text-align: center;
+    }
+
+    .b3 h1 {
+        font-size: 16px; /* ABC... wali line mobile par choti ho jaye */
+        line-height: 1.6;
+    }
+
+    .data h1 {
+        margin-left: 0 !important;
+        width: 100%;
+        font-size: 22px;
+    }
+
+    /* 5. A, B, C Sections (Alphabet Headings) */
+    .b4, .b6, .b8 {
+        margin-left: 0 !important;
+        text-align: center;
+        background: #f0f0f0; /* Heading ko alag dikhane ke liye */
+        padding: 5px 0;
+        margin-top: 20px !important;
+    }
+
+    /* 6. Links (Jo margin-left 160px tha use center kiya) */
+    .b5 a, .b7 a, .b9 a {
+        margin-left: 0 !important;
+        display: block; /* Har link apni line mein aaye */
+        text-align: center;
+        padding: 8px 0;
+        border-bottom: 1px solid #eee;
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    /* Links ka container flex hatane ke liye (agar zarurat ho) */
+    .b9 {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
+
+/* Extra small screens ke liye */
+@media (max-width: 480px) {
+    .b3 h1 {
+        font-size: 14px;
+        letter-spacing: 2px;
+    }
+}
+  </style>
+</head>
+<body>
+
+     <div class="main">
+        <a class="c" href="contect1.html">contact us: 03110341124</a>
+        <a href="Home.html">Home</a>
+        <a href="About us.html">About</a>
+        <a href="FAQs.html">FAQ's</a>
+        <!-- <a href="#Track your order">Track your order</a> -->
+        <a href="contect1.html">Contact</a>
+        <a href="form2.html">Login / Register</a>
+    </div>
+
+
+       <!-- b2 -->
+  <div class=  "container">
+    <div class="b2" style="margin-top: -56px;">
+      <img src="https://i.pinimg.com/736x/d6/89/c2/d689c261fbe0a6e0ce0791a32941ff2c.jpg" alt="">
+      <h1>Categories</h1>
+
+      <a href="Home.html"><h3>WATCHES</h3></a>
+      
+      
+    </div>
+
+
+<!-- b3 -->
+<div>
+<div class="data"><h1>BRANDS PAGES</h1></div>
+    <div class="b3"> <h1>A B C D E F G H I J K L M N O P Q R S T U V W X Y Z  </h1></div>
+<!-- b4 b5-->
+<div class="b4">
+<h1>A</h1>
+</div>
+
+<div class="b5">
+<a href="About us.html">About us</a>
+</div>
+
+
+<div class="b4">
+<h1>B</h1>
+</div>
+
+<div class="b5">
+<a href="Buy form.html">Buy Now</a>
+</div>
+
+
+
+
+<div class="b4">
+<h1>C</h1>
+</div>
+
+<div class="b5">
+<a href="contect1.html">Contect us</a>
+</div>
+
+
+
+    <div class="b4">
+<h1>E</h1>
+</div>
+
+
+<div class="b5">
+<a href="/Web%20Rolex.html#Explorer">Explorer</a>
+</div>
+
+<br>
+
+
+<!-- b6 b7 -->
+<div class="b6">
+<h1>G</h1>
+</div>
+
+<div class="b7">
+<a href="/Web%20Rolex.html#gallery">Gallery</a>
+
+</div>
+
+<br>
+
+
+
+
+<!-- b8 b9 -->
+<div class="b8">
+<h1>K</h1>
+</div>
+
+<div class="b9">
+<a href="kids.html">KIDS</a>
+<a href="product-cart 1.html">SUPERDRY 1</a>
+<a href="product-card 2.html">SUPERDRY 2</a>
+</div>
+
+<br>
+<div class="b9">
+<a href="product-cart 3.html">LACOSTE 1</a>
+<a href="product-cart 4.html">LACOSTE 2</a>
+<a href="product-cart 5.html">LACOSTE 3</a>
+</div>
+<br>
+<div class="b9">
+  <a href="product-cart 6.html">LACOSTE 4</a>
+</div>
+
+
+
+<div class="b8">
+<h1>M</h1>
+</div>
+
+<div class="b9">
+<a href="Man.html">MAN</a>
+</div>
+
+<div class="b8">
+<h1>S</h1>
+</div>
+
+<div class="b9">
+<a href="/Home.html#SHOP">SHOP</a>
+</div>
+
+<div class="b8">
+<h1>W</h1>
+</div>
+
+<div class="b9">
+<a href="Women.html">WOMEN</a>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</div>
+  </div>
+
+
+
+
+</body>
+</html>

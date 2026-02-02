@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+                     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+        .container{
+  display:flex;        /* image aur text ko side by side karta hai */
+  gap:20px;
+  align-items:flex-start;
+}
+.container img:hover{
+transform: scale(1.01);
+}
+
+/* Big Image */
+.container img{
+  width:400px;
+  height: 400px;
+  
+}
+
+/* Thumbnails Section */
+.thumbs{
+  margin-top:20px;
+}
+
+.thumbs img{
+  width:100px;
+  margin-right:10px;
+  margin-top: 0%;
+}
+.thumbs img:hover{
+transform: scale(1.03);
+}
+
+.old{
+    text-decoration: line-through;
+    color: gray;
+    margin-right: 5px;
+}
+
+.new{
+    color: red;
+    font-weight: bold;
+}
+
+
+.product-page{
+    width:90%;
+    margin:auto;
+    display:flex;
+    gap:30px;
+    padding:20px;
+}
+
+
+.product-details{
+    width:100%;
+    font-family:Arial;
+    /* margin-left: 700px; */
+}
+.option-box label{
+    display:block;
+    margin:8px 0;
+    font-size:18px;
+        
+
+}
+
+select{
+    padding:8px;
+    margin-bottom:10px;
+    width:200px;
+}
+
+.banks{
+    border:1px solid #ccc;
+    padding:15px;
+    border-radius:10px;
+}
+
+/* Responsive Mobile */
+@media(max-width:768px){
+    .product-page{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .product-image img{
+        width:100%;
+    }
+}
+
+.container{
+    width:90%;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    border:1px solid #ddd;
+    padding:15px;
+    border-radius:5px;
+}
+
+/* --- Each Box --- */
+.box{
+    width:30%;
+    min-width:250px;
+    display:flex;
+    align-items:flex-start;
+    gap:15px;
+}
+
+/* --- Icon Style --- */
+.icon{
+    width:55px;
+    height:55px;
+    border-radius:50%;
+    border:2px solid #777;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:20px;
+    font-weight:bold;
+}
+
+/* --- Tabs Section --- */
+.tabs{
+    width:90%;
+    margin:25px auto;
+    display:flex;
+    gap:10px;
+}
+
+.tabs a{
+    flex:1;
+    padding:12px;
+    text-align:center;
+    border-radius:5px;
+    border:1px solid #ddd;
+    font-weight:bold;
+    cursor:pointer;
+    text-decoration: none;
+    color: gold;
+    background-color: black;
+}
+
+.tabs a:active{
+    background:#f7a622;
+    color:white;
+}
+.specs{
+  width:90%;
+  max-width:700px;
+  margin:30px auto;
+  background:#fff;
+  border-radius:6px;
+  overflow:hidden;
+}
+
+.row{
+  display:flex;
+  justify-content:space-between;
+  padding:14px 18px;
+  border-bottom:1px solid #e0e0e0;
+}
+
+.row span:first-child{
+  font-weight:600;
+  color:#444;
+  text-transform:uppercase;
+  font-size:13px;
+}
+
+.row span:last-child{
+  color:#222;
+  font-size:14px;
+}
+
+
+/* * BUY NOW */ 
+
+ .cart-container { background: white; width: 350px; padding: 20px; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        .cart-header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #ddd; padding-bottom: 10px; }
+        .cart-item { display: flex; align-items: center; padding: 20px 0; border-bottom: 1px solid #eee; }
+        .item-img { width: 60px; height: 80px; background: #fce4ec; border-radius: 5px; margin-right: 15px; }
+        .item-details { flex-grow: 1; }
+        .item-title { font-weight: bold; font-size: 14px; margin-bottom: 5px; }
+        .item-price { color: #555; font-size: 14px; }
+        .controls { display: flex; align-items: center; margin-top: 10px; }
+        .quantity-box { border: 1px solid #ddd; border-radius: 5px; display: flex; align-items: center; padding: 5px; }
+        .qty-btn { background: none; border: none; font-size: 18px; cursor: pointer; padding: 0 10px; }
+        .qty-val { width: 30px; text-align: center; border: none; font-size: 14px; }
+        .delete-btn { margin-left: 15px; cursor: pointer; color: #777; font-size: 18px; background: none; border: none; }
+        .summary { margin-top: 20px; }
+        .total-row { display: flex; justify-content: space-between; font-weight: bold; font-size: 18px; }
+        .checkout-btn { width: 100%; background: black; color: white; border: none; padding: 15px; border-radius: 25px; margin-top: 15px; cursor: pointer; font-weight: bold; }
+
+
+.cart-item img{
+    width: 80px;
+    height: 80px;
+    margin-right: 7%;
+}
+
+.btn-primary{
+   background-color: black;
+   color: #f7a622;
+    width: 50%;
+    margin-left: 25%;
+}
+.checkout-btn a{
+text-decoration: none;
+color: white;
+
+}
+
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Left Image -->
+  <img src="https://royalwrist.pk/wp-content/smush-webp/2024/12/MG_1510-300x300.jpg.webp">
+
+  <!-- Right Text -->
+  <div>
+    <h1>LACOSTE</h1>
+    <p>
+Lacoste Women’s/Kid’s Quartz Dark Green & Black Silicone Strap Multi Color Dial 40mm Watch 
+    </p>
+    <hr>
+<span class="old"><h1>2,999</h1></span>
+<hr>
+<span class="new"><h1>1,999</h1></span>
+<hr>
+
+<ul>
+    <li>Like New</li>
+    <li>100% Original</li>
+    <li>Comes with Royal Wrist Box</li>
+    <li>7 Days Return & Exchange Policy: (click here for T&C)</li>
+<li>For Delivery and info:</li>
+<li>03110341124</li>
+</ul>
+  </div>
+</div>
+
+<!-- Neeche chhoti pictures -->
+<div class="thumbs">
+  <img src="https://royalwrist.pk/wp-content/smush-webp/2024/12/MG_1511-300x300.jpg.webp">
+  <img src="https://royalwrist.pk/wp-content/smush-webp/2024/12/MG_1516-300x300.jpg.webp">
+  <img src="https://royalwrist.pk/wp-content/smush-webp/2024/12/MG_1515-300x300.jpg.webp">
+  <img src="https://royalwrist.pk/wp-content/smush-webp/2024/12/MG_1513-300x300.jpg.webp">
+  <img src="https://royalwrist.pk/wp-content/smush-webp/2024/12/MG_1523-300x300.jpg.webp">
+</div>
+
+<div class="product-page">
+
+    <!-- Right Side Options -->
+    <div class="product-details">
+
+        <h1>Product Price</h1>
+
+        <div class="option-box">
+            <label>
+                <input type="checkbox"> Greeting Card
+            </label>
+
+            <label>
+                <input type="checkbox"> Gift Wrap (+ Rs 200)
+            </label>
+        </div>
+
+        <div class="colors">
+            <p>Dial Color:</p>
+            <select>
+                <option>Black</option>
+                <option>Silver</option>
+                <option>Golden</option>
+            </select>
+
+            <p>Strap Color:</p>
+            <select>
+                <option>Black</option>
+                <option>Brown</option>
+                <option>Blue</option>
+            </select>
+        </div>
+
+        <p>Dial Size:</p>
+        <select>
+            <option>36mm</option>
+            <option>38mm</option>
+            <option>40mm</option>
+        </select>
+
+        <h3>Discount Available on These Banks:</h3>
+        <div class="banks">
+            <p>MCB | Meezan | Bank Islami | BOP | Askari</p>
+        </div>
+<hr>
+<p>Product price:₨2,999</p>
+<hr>
+<p>Total options:₨0</p>
+<hr>
+<p>Order total:	₨19,990</p>
+    </div>
+
+</div>
+
+
+<div class="container">
+
+    <div class="box">
+        <h3>Authenticity Guarantee:</h3>
+        <p>All products are 100% authentic guaranteed.</p>
+    </div>
+
+    <div class="box">
+        <h3>Easy Returns:</h3>
+        <p>7 Days easy return or exchange.</p>
+    </div>
+
+    <div class="box">
+        <h3>Need Help:</h3>
+        <p>Call our support team anytime.</p>
+    </div>
+
+</div>
+
+
+                      <!--BUY NOW BUTTON  -->
+   <button class="btn-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#staticBackdrop" aria-controls="staticBackdrop">
+  BUY NOW
+</button>
+
+<div class="offcanvas offcanvas-start" data-bs-backdrop="static" tabindex="-1" id="staticBackdrop" aria-labelledby="staticBackdropLabel">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title" id="staticBackdropLabel"></h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+  </div>
+  <div class="offcanvas-body">
+    <div>
+      
+        
+<div class="container">
+ <div class="cart-container" id="cart">
+    <div class="cart-header">
+        <span>Kids <span id="cart-count">Watch</span></span>
+        <span>&times;</span>
+    </div>
+
+    <div class="cart-item" id="item-1">
+        <!-- <div class="item-img"></div> -->
+<img src="https://royalwrist.pk/wp-content/smush-webp/2024/12/MG_1511-300x300.jpg.webp" alt="">
+        <div class="item-details">
+            <div class="item-title">LACOSTE <br> 40mm</div>
+            <div class="item-price">Rs.<span id="unit-price">1,999</span>.00</div>
+            
+            <div class="controls">
+                <div class="quantity-box">
+                    <button class="qty-btn" onclick="updateQty(-1)">-</button>
+                    <input type="text" class="qty-val" id="qty" value="1" readonly>
+                    <button class="qty-btn" onclick="updateQty(1)">+</button>
+                </div>
+                <button class="delete-btn" onclick="removeItem()">🗑</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="summary">
+        <div class="total-row">
+            <span>Estimated total</span>
+            <span>Rs.<span id="total-price">1,999</span>.00 PKR</span>
+        </div>
+        <button class="checkout-btn"><a href="Buy form.html">CHECK OUT</a></button>
+    </div>
+</div>
+
+<!-- <button onclick="alert('buy hogaya ha ap ap ghar jao')">buy Now</button> -->
+
+<script>
+
+ const unitPrice = 1999;
+    let quantity = 1;
+
+    function updateQty(val) {
+        quantity += val;
+        if (quantity < 1) quantity = 1; // Kam se kam 1 item hona chahiye
+        
+        document.getElementById('qty').value = quantity;
+        updateTotal();
+    }
+
+    function updateTotal() {
+        let total = quantity * unitPrice;
+        document.getElementById('total-price').innerText = total.toLocaleString();
+    }
+
+    function removeItem() {
+        if(confirm("Kya aap is item ko delete karna chahte hain?")) {
+            document.getElementById('item-1').style.display = 'none';
+            document.getElementById('total-price').innerText = '0';
+            document.getElementById('cart-count').innerText = '0';
+        }
+    }
+
+</script>
+
+
+ </div>
+</div>
+    </div>
+  </div>
+</div>
+</div>
+
+
+
+
+
+<h2>Superdry Women’s/Kids Quartz White Silicone Chain White Dial 39mm Watch SYL120W
+</h2>
+
+<ul>
+<li>Like NEW </li>
+<li>100% Original</li>
+<li>Comes with Royal Wrist Box</li>
+<li>(One) Year Official Royal Wrist Warranty</li>
+<li>7 Days Return & Exchange Policy: (click here for T&C)</li>
+<li>For Delivery and info:</li>
+<li>About this product</li>
+<li>Product Identifiers</li>
+<li>03110341124</li>
+</ul>
+
+
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</head>
+</body>

@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect & Rent - Votre plateforme collaborative</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+
+  <style>
+.main {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            background-color: black;
+            padding: 10px 0;
+        }
+ .main a {
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+            font-weight: bol
+        }
+
+        .main a:hover {
+
+            color: yellow;
+
+        }
+
+        .rolex img {
+            width: 200px;
+            height: 100px;
+        }
+
+
+    :root {
+      --primary-color: #3498db;
+      --secondary-color: #2ecc71;
+      --dark-color: #2c3e50;
+      --light-color: #ecf0f1;
+      --text-color: #333;
+      --subtle-text-color: #7f8c8d;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: var(--light-color);
+      color: var(--text-color);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+    }
+
+    /* --- Barre de Navigation --- */
+    .navbar {
+      background-color: var(--dark-color);
+      color: white;
+      padding: 15px 0;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    }
+
+    .navbar .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .navbar-brand {
+      font-size: 1.8em;
+      font-weight: 700;
+      color: white;
+      text-decoration: none;
+    }
+
+    .navbar-nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 25px;
+      font-weight: 400;
+      transition: color 0.3s ease;
+    }
+
+    .navbar-nav a:hover {
+      color: var(--primary-color);
+    }
+
+    /* --- Section Héro / Bannière Principale --- */
+    .hero {
+      background: linear-gradient(to right, var(--primary-color), #2980b9);
+      color: white;
+      padding: 80px 20px;
+      text-align: center;
+      border-radius: 0 0 10px 10px;
+      margin-bottom: 40px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    .hero h1 {
+      font-size: 3.5em;
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+
+    .hero p.tagline {
+      font-size: 1.3em;
+      margin-bottom: 40px;
+      max-width: 800px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .hero .cta-button {
+      display: inline-block;
+      background-color: var(--secondary-color);
+      color: white;
+      padding: 15px 35px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1em;
+      transition: background-color 0.3s ease, transform 0.3s ease;
+    }
+
+    .hero .cta-button:hover {
+      background-color: #27ae60;
+      transform: translateY(-3px);
+    }
+
+    /* --- Sections de Service Générales --- */
+    .section-wrapper {
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .section-card {
+      background-color: white;
+      border-radius: 10px;
+      padding: 35px;
+      flex: 1;
+      /* Permet aux cartes de prendre l'espace disponible */
+      min-width: 300px;
+      /* Largeur minimale pour les cartes */
+      max-width: 48%;
+      /* Deux cartes par ligne */
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+      text-align: left;
+      border-top: 5px solid var(--primary-color);
+    }
+
+    .section-card:nth-child(2) {
+      border-top-color: var(--secondary-color);
+      /* Couleur différente pour la 2ème carte */
+    }
+
+    .section-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .section-card h2 {
+      color: var(--dark-color);
+      font-size: 2em;
+      margin-top: 0;
+      margin-bottom: 15px;
+      font-weight: 600;
+    }
+
+    .section-card p {
+      color: var(--subtle-text-color);
+      line-height: 1.7;
+    }
+
+    .section-card .button {
+      display: inline-block;
+      background-color: var(--primary-color);
+      color: white;
+      padding: 12px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      margin-top: 25px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+
+    .section-card:nth-child(2) .button {
+      background-color: var(--secondary-color);
+      /* Couleur différente pour le bouton de la 2ème carte */
+    }
+
+    .section-card .button:hover {
+      opacity: 0.9;
+    }
+
+    /* --- Section "Pourquoi nous choisir ?" --- */
+    .why-choose-us {
+      padding: 60px 0;
+      text-align: center;
+      background-color: #f9f9f9;
+      margin-bottom: 40px;
+      border-radius: 10px;
+    }
+
+    .why-choose-us h2 {
+      font-size: 2.5em;
+      color: var(--dark-color);
+      margin-bottom: 50px;
+      font-weight: 700;
+    }
+
+    .benefits-grid {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .benefit-item {
+      background-color: white;
+      border-radius: 10px;
+      padding: 30px;
+      width: 28%;
+      /* 3 colonnes */
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s ease;
+    }
+
+    .benefit-item:hover {
+      transform: translateY(-5px);
+    }
+
+    .benefit-item i {
+      font-size: 3em;
+      color: var(--primary-color);
+      margin-bottom: 20px;
+    }
+
+    .benefit-item h3 {
+      font-size: 1.4em;
+      color: var(--dark-color);
+      margin-bottom: 10px;
+    }
+
+    .benefit-item p {
+      font-size: 0.95em;
+      color: var(--subtle-text-color);
+    }
+
+    /* --- Section Contenu (Exemple d'objets/services) --- */
+    .content-section {
+      padding: 40px 0;
+      margin-bottom: 40px;
+    }
+
+    .content-section h2 {
+      font-size: 2.2em;
+      color: var(--dark-color);
+      text-align: center;
+      margin-bottom: 30px;
+      font-weight: 600;
+    }
+
+    .item-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      /* Grille responsive */
+      gap: 25px;
+    }
+
+    .item-card {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+      overflow: hidden;
+      text-align: left;
+      transition: transform 0.3s ease;
+    }
+
+    .item-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .item-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .item-card-content {
+      padding: 20px;
+    }
+
+    .item-card-content h3 {
+      font-size: 1.3em;
+      color: var(--dark-color);
+      margin-top: 0;
+      margin-bottom: 10px;
+    }
+
+    .item-card-content p {
+      font-size: 0.9em;
+      color: var(--subtle-text-color);
+      margin-bottom: 15px;
+      height: 40px;
+      /* Hauteur fixe pour la description */
+      overflow: hidden;
+    }
+
+    .item-card-price {
+      font-size: 1.4em;
+      font-weight: 700;
+      color: var(--primary-color);
+      margin-bottom: 15px;
+    }
+
+    .item-card .view-button {
+      display: block;
+      background-color: var(--primary-color);
+      color: white;
+      padding: 10px 15px;
+      border-radius: 5px;
+      text-align: center;
+      text-decoration: none;
+      font-weight: 600;
+      transition: background-color 0.3s ease;
+    }
+
+    .item-card .view-button:hover {
+      background-color: #2980b9;
+    }
+
+    /* --- Pied de page --- */
+    .footer {
+      background-color: var(--dark-color);
+      color: white;
+      padding: 40px 0;
+      text-align: center;
+      font-size: 0.9em;
+      margin-top: 50px;
+    }
+
+    .footer-links a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      transition: color 0.3s ease;
+    }
+
+    .footer-links a:hover {
+      color: var(--primary-color);
+    }
+
+    .footer p {
+      margin-top: 20px;
+      margin-bottom: 0;
+      color: #bdc3c7;
+    }
+
+    /* --- Responsive Design --- */
+    @media (max-width: 992px) {
+      .section-card {
+        max-width: 100%;
+        /* Une carte par ligne sur tablettes */
+      }
+
+      .benefit-item {
+        width: 45%;
+        /* 2 colonnes sur tablettes */
+      }
+    }
+
+    @media (max-width: 768px) {
+      .navbar .container {
+        flex-direction: column;
+      }
+
+      .navbar-nav {
+        margin-top: 15px;
+      }
+
+      .navbar-nav a {
+        margin: 0 10px;
+      }
+
+      .hero h1 {
+        font-size: 2.5em;
+      }
+
+      .hero p.tagline {
+        font-size: 1em;
+      }
+
+      .section-wrapper {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .section-card {
+        width: 90%;
+        /* Prend plus de largeur sur petits écrans */
+      }
+
+      .why-choose-us h2 {
+        font-size: 2em;
+      }
+
+      .benefits-grid {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .benefit-item {
+        width: 90%;
+        /* Une colonne sur mobiles */
+      }
+    }
+    .navbar-brand a:hover{
+color:#2980b9;
+    }
+    .navbar-nav img{
+width: 30%;
+height: 100%; 
+margin-left: 8%;
+  }
+
+    .messaage-box textarea{
+        width: 300px;
+        height: 50px;
+    }
+    .butt button{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 250px;
+        height: 40px;
+        background-color: rgb(0, 0, 0);
+        margin-left: 30px;
+        margin-top: 10px;
+    }
+    .butt a{
+        color:white;
+    }
+    .butt a{
+      margin-right: 50px;
+      
+    }
+   
+ .navbar-nav a{
+ padding-left:15% ;
+ }
+
+ @media (max-width:1440px){
+  .main a{
+    font-size:15px;
+  }
+}
+
+/* Laptop */
+@media (max-width:1024px){
+  .main{
+    gap:18px;
+  }
+}
+
+/* Tablet */
+@media (max-width:768px){
+  .main a{
+    font-size:14px;
+  }
+}
+
+/* Mobile */
+@media (max-width:480px){
+  .main{
+    gap:10px;
+    padding:0 8px;
+  }
+
+  .main a{
+    font-size:12px;
+  }
+}
+
+  </style>
+</head>
+
+<body> <div class="main">
+        <a class="c" href="contect1.html">contact us: 03110341124</a>
+        <a href="Home.html">Home</a>
+        <a href="About us.html">About</a>
+        <a href="FAQs.html">FAQ's</a>
+        <!-- <a href="#Track your order">Track your order</a> -->
+        <a href="contect1.html">Contact</a>
+        <a href="form2.html">Login / Register</a>
+    </div>
+
+
+
+  <nav class="navbar">
+    <div class="container">
+      
+
+      <div class="navbar-nav">
+    
+<img src="https://i.pinimg.com/736x/d6/89/c2/d689c261fbe0a6e0ce0791a32941ff2c.jpg" alt="">
+      
+       
+           <section class="contact-management-section">
+          <div class="container">
+            <fieldset>
+            <h2>Manage your contacts</h2>
+            <p class="tagline"> personal contacts.</p>
+</fieldset>
+<br>
+            <div class="contact-form-container">
+              <fieldset>
+              <h2>Add a new contact</h2>
+              <form id="contactForm" class="contact-form">
+                <div class="messaage-box">
+                <h5>  FULL NAME :</h5>    
+                 <textarea placeholder="NAME" required></textarea>
+
+                </div>
+                
+                <div class="messaage-box">
+                <h5>   EMAIL :</h5>
+                <textarea placeholder="Email" required></textarea>
+                </div>
+                <div class="messaage-box">
+                    <h5> Telephone :</h5>
+                <textarea placeholder="Number" required></textarea>
+                </div>
+                <div class="messaage-box">
+                       <h5>Message :</h5>
+                <textarea placeholder="Your Message" required></textarea>
+
+                </div>
+                 
+                <div class="butt">
+                    <button><a href="">ADD CONTECT</a></button>
+                </div>
+
+              </form>
+              
+            </div>
+
+              <div class="contact-list-container">
+                <fieldset>
+              <h2>List of your contacts</h2>
+              <ul id="contactList" class="contact-list">
+                <li class="contact-item">
+                    <div class="contact-info">
+                       EMAIL
+                      <p>riyyanriaz546@gmail.com</p> 
+                        
+                        <p>Telephone: 03 11 03 41 12 4</p>
+                  </div>
+                </li>
+                <li class="contact-item">
+                  <div class="contact-info">
+                    <p>Email: riyyan894@example.com</p>
+                    <p>Telephone: 03 110 34 56 72</p>
+                  </div>
+                </li>
+              </ul>
+              <p id="noContactsMessage" style="display: none; text-align: center; color: #777;">Aucun contact enregistré pour le moment.</p>
+            </div>
+        </section>
+      </div>
+  </nav>
+</fieldset>
+  <section class="hero">
+    <div class="container">
+      <h1>VISIT MY WEBSITE</h1>
+      <p class="tagline">Explore stylish and premium watches designed to match your personality, lifestyle, and every important moment</p>
+      <a href="Home.html" class="cta-button">VISIT</a>
+    </div>
+  </section>
+
+  <section class="container section-wrapper">
+    <div class="section-card" id="objets">
+      <h2>⌚ A Watch for Everyone</h2>
+      <p>Discover a premium collection of watches for men, women, and kids, designed to match every style and age.
+Our watches combine modern design, comfort, and reliable quality, making them perfect for daily wear and special occasions alike.</p>
+      <a href="Web Rolex.html" class="button">Explore Watches <i class="fas fa-arrow-right"></i></a>
+    </div>
+
+    <div class="section-card" id="services">
+      <h2>🛍️ Smart Shopping Experience</h2>
+      <p>Enjoy a smooth and user-friendly website experience with a well-designed homepage, easy registration, and quick contact options.
+We focus on convenience, trust, and customer satisfaction to make your watch shopping simple and enjoyable.</p>
+      <a href="Home.html" class="button">Visit Website<i class="fas fa-arrow-right"></i></a>
+    </div>
+  </section>
+
+  <section class="why-choose-us">
+    <div class="container">
+      <h2>Why Choose Royal Watching?</h2>
+      <p>Royal Watching is a place where style, quality, and trust come together.
+We bring you a premium collection of original Rolex watches for men, women, and kids, designed to suit every taste and every age.</p>
+      <div class="benefits-grid">
+        <div class="benefit-item">
+          <i class="fas fa-handshake"></i>
+          <h3>🕰️ Premium Rolex Collection</h3>
+<p>At Royal Watching, we offer a wide range of original and high-quality Rolex watches. Whether you are looking for a luxury men’s watch, an elegant women’s design, or a stylish and comfortable kids’ watch, our collection is carefully selected to deliver timeless style, durability, and class.</p>
+        </div>
+        <div class="benefit-item">
+          <i class="fas fa-leaf"></i>
+          <h3>👨‍👩‍👧 Watches for Men, Women & Kids</h3>
+<p>We believe that every age and personality deserves its own style. That’s why Royal Watching provides bold and classic watches for men, graceful and trendy designs for women, and safe, attractive, and comfortable watches for kids — all available in one trusted place.</p>
+        </div>
+        <div class="benefit-item">
+          <i class="fas fa-coins"></i>
+          <h3>✅ Trust, Quality & Customer Satisfaction</h3>
+<p>Customer trust is our top priority. At Royal Watching, each watch goes through strict quality checks and comes from trusted sources. We focus on delivering genuine products, reliable service, and complete customer satisfaction for a smooth and confident shopping experience.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="content-section">
+    <div class="container">
+      <h2>ROYAL WEATCHES</h2>
+      <div class="item-grid">
+        <div class="item-card">
+          <img src="https://royalwrist.pk/wp-content/smush-webp/2024/06/MG_9063-600x600.jpg.webp" alt="Perceuse Visseuse">
+          <div class="item-card-content">
+            <h3>SUPERDRY WEATCH</h3>
+            <p>Superdry Women’s/Kids Quartz Black Silicone Strap Black Dial 38mm Watch</p>
+            <div class="item-card-price">Mega Sale Rs1,999</div>
+            <a href="http://127.0.0.1:5500/product-card%202.html" class="view-button">Select option</a>
+          </div>
+        </div>
+        <div class="item-card">
+          <img src="https://royalwrist.pk/wp-content/smush-webp/2024/12/MG_0965-1-600x600.jpg.webp" alt="">
+          <div class="item-card-content">
+            <h3>LACOSTE WEATCH</h3>
+            <p>Lacoste Kids Quartz Black & Yellow Silicone Strap Black Dial 40mm Watch 2020070</p>
+            <div class="item-card-price">Mega Sale Rs2,499</div>
+            <a href="http://127.0.0.1:5500/product-cart%203.html" class="view-button">Select option</a>
+          </div>
+        </div>
+        <div class="item-card">
+          <img src="https://royalwrist.pk/wp-content/smush-webp/2025/01/2-119-600x600.jpg.webp" alt="">
+          <div class="item-card-content">
+            <h3>HUGO BOSS</h3>
+            <p>Hugo Boss Men’s Quartz Gold Stainless Steel Black Dial 41mm Watch 1514077</p>
+            <div class="item-card-price">Mega Sale ₨9,599</div>
+            <a href="Man.html" class="view-button">Select option</a>
+          </div>
+        </div>
+        <div class="item-card">
+          <img src="https://royalwrist.pk/wp-content/smush-webp/2025/08/1-80-600x600.jpg.webp" alt="">
+          <div class="item-card-content">
+            <h3>SWAROVSKI</h3>
+            <p>SWAROVSKI Women’s Swiss Made Quartz Silver Stainless Steel Black Dial 35mm Watch 1160305</p>
+            <div class="item-card-price">Mega Sale ₨5,499</div>
+            <a href="Women.html" class="view-button">Select option</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-links">
+        <a href="#">About us</a> |
+        <a href="Home.html">Home</a> |
+        <a href="form2.html">Register</a> |
+        <a href="contect1.html">Contact</a>
+      </div>
+      <p>&copy; The Biggest sale of 2026</p>
+    </div>
+  </footer>
+</body>
+
+</html>

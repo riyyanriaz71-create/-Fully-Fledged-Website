@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+/* HEADER HEADER*/
+   body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0%;
+            background-color: white;
+        }
+         .icons i {
+            margin-left: 15px;
+            font-size: 20px;
+            cursor: pointer;
+        }
+        .main {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            background-color: black;
+            padding: 10px 0;
+        }
+        .main a {
+            color: white;
+            text-decoration: none;
+            font-weight: bol
+        }
+        .main a:hover {
+
+            color: yellow;
+
+        }
+        .rolex img {
+             width: 170px;
+            height: 170px;
+        }
+        .rolex {
+            display: flex;
+            background-color: rgb(0, 0, 0);
+            gap: 50px;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px;
+        }
+        .rolex a {
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+            font-weight: bold;   
+        }
+       
+        .rolex a:hover {
+            color: yellow;
+        }
+/* HEADER END */
+
+
+        .product{
+             display: flex;
+            gap: 20px;
+          
+        }
+        .product-card{
+    width: 280px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    font-family: Arial;
+    background: white;
+}
+  .product-card :hover{
+    transform: scale(1.02);
+  }
+
+.product-card img{
+    width: 100%;
+    border-radius: 6px;
+}
+
+.product-card h3{
+    color: #b38b00;
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.detail{
+    font-size: 13px;
+    color: #444;
+}
+
+.price{
+    margin: 10px 0;
+}
+
+.old{
+    text-decoration: line-through;
+    color: gray;
+    margin-right: 5px;
+}
+
+.new{
+    color: red;
+    font-weight: bold;
+}
+
+.btn{
+    background: #ffc107;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-weight: bold;
+    border-radius: 4px;
+}
+.btn a{
+    text-decoration: none;
+    color: black;
+}
+
+.btn:hover{
+    background: #e0a800;
+}
+
+    /* KIDS SECTION */
+   .KIDS{
+    display: flex;
+    background-color: black;
+    color: white;
+    justify-content: center;
+    padding: 30px; 
+}
+.KIDS a{
+    text-decoration: none;
+    color: white;
+}
+        .KIDS h1:hover{
+         color: gold;
+        }
+        .KIDS h1:active{
+            color: rgb(255, 255, 202);
+        }
+/* --- KIDS PAGE RESPONSIVE CODE --- */
+
+@media (max-width: 768px) {
+    /* 1. Navbar aur Header */
+    .main {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+        padding: 15px 0;
+    }
+
+    .rolex {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .rolex nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+    }
+
+    /* 2. Product Grid System */
+    .product {
+        display: flex;
+        flex-wrap: wrap; /* Card ko niche lane ke liye */
+        justify-content: center; /* Center mein dikhane ke liye */
+        gap: 10px;
+        padding: 10px;
+    }
+
+    /* 3. Product Card Adjustments */
+    .product-card {
+        width: 44% !important; /* Mobile par ek line mein 2 cards dikhenge */
+        padding: 10px;
+        margin-bottom: 10px;
+    }
+
+    .product-card img {
+        height: auto;
+    }
+
+    .product-card h3 {
+        font-size: 15px;
+    }
+
+    .detail {
+        font-size: 11px;
+        height: 60px; /* Text alignment ke liye */
+        overflow: hidden;
+    }
+
+    .price {
+        font-size: 14px;
+    }
+
+    .btn {
+        width: 100%; /* Mobile par button bada kar diya click karne ke liye */
+        padding: 8px 5px;
+        font-size: 11px;
+    }
+
+    /* 4. Heading Adjustment */
+    .KIDS {
+        padding: 15px;
+    }
+
+    .KIDS h1 {
+        font-size: 20px;
+    }
+}
+
+/* Chote Mobile Screens ke liye (Extra Care) */
+@media (max-width: 480px) {
+    .product-card {
+        width: 90% !important; /* Bohot chote mobile par ek line mein 1 card */
+    }
+}
+
+
+/* FOOTER */
+        * {
+  /* margin: 0;
+  padding: 0; */
+  /* box-sizing: border-box; */
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+
+header {
+      color: #fff;
+  line-height: 1.6;
+  background: #000;
+  padding: 1rem 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.5);
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color:gold;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #fff;
+}
+
+.hero {
+  background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+  padding: 4rem 0;
+  text-align: center;
+}
+
+.hero h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+}
+
+.btn {
+  /* background: ; */
+  color: #000;
+  padding: 0.8rem 2rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+
+
+.features {
+  background: #222;
+  padding: 3rem 0;
+  text-align: center;
+}
+
+.feature {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.contact {
+  padding: 4rem 0;
+  background: #1a1a1a;
+}
+
+.contact h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+form {
+  max-width: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+}
+
+input, textarea {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: none;
+  border-radius: 5px;
+  font-size: 1rem;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem 0;
+  background: #000;
+  margin-top: 2rem;
+}
+
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  nav a {
+    margin: 10px 0;
+  }
+
+  .hero h2 {
+    font-size: 2rem;
+  }
+}
+.hero-content a{
+    text-decoration: none;
+}
+.container h1{
+color: goldenrod;
+}
+
+.container h2{
+color: goldenrod;
+}
+.KIDS h1{
+color: goldenrod;
+}
+.KIDS  h1{
+  color: white;
+}
+.KIDS{
+   margin-top: 2%;
+}
+.icons a{
+    margin-right: 20px;
+}
+.rolex img{
+    margin-left: 20px;
+}
+
+
+
+    </style>
+
+    
+
+
+
+
+</head>
+<body>
+
+      
+    <div class="main">
+        <a class="c" href="contect1.html">contact us: 03110341124</a>
+        <a href="Home.html">Home</a>
+        <a href="About us.html">About</a>
+        <a href="FAQs.html">FAQ's</a>
+        <!-- <a href="#Track your order">Track your order</a> -->
+        <a href="contect1.html">Contact</a>
+        <a href="form2.html">Login / Register</a>
+    </div>
+
+    <br>
+
+    <!-- Rolex pages -->
+    <div class="rolex">
+<img src="https://i.pinimg.com/736x/d6/89/c2/d689c261fbe0a6e0ce0791a32941ff2c.jpg" alt="">
+      <nav>
+            <a href="Home.html">HOME</a>
+            <a href="/Home.html#SHOP">SHOP</a>
+            <a href="Man.html">MAN</a>
+            <a href="Women.html">WOMEN</a>
+            <a href="kids.html">KIDS</a>
+            <a href="Brands1.html">Brands Pages</a>
+        </nav>
+        <div class="icons">
+                     <a href=""> <i class="fa-regular fa-heart"></i></a>
+
+          <a href="">  <i class="fa-solid fa-cart-shopping"></i></a>
+            <a href=""><i class="fa-brands fa-facebook"></i></a>
+           <a href=""> <i class="fa-brands fa-instagram"></i></a>
+           <a href=""> <i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+    </div>
+
+<div class="KIDS">
+<a href=""><h1>KIDS WATCHES</h1></a>
+</div>
+
+    <div class="product">
+        <!-- 1 -->
+    <div class="product-card">
+    <img src="https://royalwrist.pk/wp-content/smush-webp/2024/06/MG_9212-300x300.jpg.webp" alt="Product">
+
+    <h3>SUPERDRY</h3>
+
+    <p class="detail">
+      Superdry Women’s/Kids Quartz Blue Silicone Strap Blue Dial 38mm Watch SYG198UR
+    </p>
+
+    <p class="price">
+        <span class="old">Rs2,000</span>
+        <span class="new">Rs1,600</span>
+    </p>
+
+    <button class="btn"><a href="product-cart 1.html">SELECT OPTIONS</a></button>
+</div>   
+              
+           <!-- 2 -->
+    <div class="product-card">
+    <img src="https://royalwrist.pk/wp-content/smush-webp/2024/06/MG_9063-600x600.jpg.webp" alt="Product">
+
+    <h3>SUPERDRY</h3>
+
+    <p class="detail">Superdry Women’s/Kids Quartz Black Silicone Strap Black Dial 38mm Watch </p>
+
+    <p class="price">
+        <span class="old">Rs2,999</span>
+        <span class="new">Rs1,999</span>
+    </p>
+
+    <button class="btn"><a href="product-card 2.html">SELECT OPTIONS</a></button>
+</div>
+
+
+<!-- 3 -->
+
+ <div class="product-card">
+    <img src="https://royalwrist.pk/wp-content/smush-webp/2024/12/MG_0965-1-600x600.jpg.webp" alt="Product">
+
+    <h3>LACOSTE</h3>
+
+    <p class="detail">
+    Lacoste Kids Quartz Black & Yellow Silicone Strap Black Dial 40mm Watch 2020070
+    </p>
+
+    <p class="price">
+        <span class="old">Rs3,499</span>
+        <span class="new">Rs2,499</span>
+    </p>
+
+    <button class="btn"><a href="product-cart 3.html">SELECT OPTIONS</a>
+    </button>
+</div>
+
+<!-- 4 -->
+  <div class="product-card">
+    <img src="https://royalwrist.pk/wp-content/smush-webp/2024/12/MG_1394-600x600.jpg.webp" alt="Product">
+
+    <h3>LACOSTE</h3>
+
+    <p class="detail">
+  Lacoste Women’s/Kid’s Quartz Navy Blue Silicone Strap Navy Blue Dial 40mm Watch 
+    </p>
+
+    <p class="price">
+        <span class="old">Rs2,999</span>
+        <span class="new">Rs1,999</span>
+    </p>
+
+    <button class="btn"><a href="product-cart 4.html">SELECT OPTIONS</a>
+    </button>
+</div>
+</div>
+
+<br><br>
+       <!-- 5 -->
+<div class="product">
+
+<div class="product-card">
+    <img src="https://royalwrist.pk/wp-content/smush-webp/2023/10/MG_4634-600x600.jpg.webp" alt="Product">
+
+    <h3>LACOSTE</h3>
+
+    <p class="detail">
+Lacoste Kids Quartz Pink White Silicone Strap Pink White Dial 40mm Watch 
+    </p>
+
+    <p class="price">
+        <span class="old">₨2,999</span>
+        <span class="new">₨1,999</span>
+    </p>
+
+    <button class="btn"><a href="product-cart 5.html">SELECT OPTIONS</a>
+    </button>
+</div>
+
+<!-- 6 -->
+
+<div class="product-card">
+    <img src="https://royalwrist.pk/wp-content/smush-webp/2024/12/MG_1511-600x600.jpg.webp" alt="Product">
+
+    <h3>LACOSTE</h3>
+
+    <p class="detail">
+Lacoste Women’s/Kid’s Quartz Dark Green & Black Silicone Strap Multi Color Dial 40mm 
+    </p>
+
+    <p class="price">
+        <span class="old">2,999</span>
+        <span class="new">1,999</span>
+    </p>
+
+    <button class="btn"><a href="product-cart 6.html">SELECT OPTIONS</a>
+    </button>
+</div>
+
+<!-- 7 -->
+
+<div class="product-card">
+    <img src="https://royalwrist.pk/wp-content/smush-webp/2024/02/MG_2789-600x600.jpg.webp" alt="Product">
+
+    <h3>LACOSTE</h3>
+
+    <p class="detail">
+Lacoste Kids Quartz Blue & Green Silicone Strap Blue Dial 40mm Watch 2020069
+    </p>
+
+    <p class="price">
+        <span class="old">2,999</span>
+        <span class="new">1,999</span>
+    </p>
+
+    <button class="btn"><a href="product-cart 7.html">SELECT OPTIONS</a>
+    </button>
+</div>
+
+<!-- 8 -->
+
+<div class="product-card">
+    <img src="https://royalwrist.pk/wp-content/smush-webp/2024/08/MG_5962-600x600.jpg.webp" alt="Product">
+
+    <h3>LACOSTE</h3>
+
+    <p class="detail">
+Lacoste Kid’s Quartz Navy Blue Silicone Strap Navy Blue Dial 44mm Watch 2010703
+    </p>
+
+    <p class="price">
+        <span class="old">₨2,999</span>
+        <span class="new">₨1,999</span>
+    </p>
+
+    <button class="btn"><a href="product-cart 8.html">SELECT OPTIONS</a>
+    </button>
+</div>
+</div>
+
+ 
+
+<!-- index.html -->
+
+  <header>
+    <div class="container">
+      <h1>Rolex Kids Watch</h1>
+      <nav>
+        <a href="Home.html">Home</a>
+        <a href="contect1.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>All Modals In Rolex Watches</h2>
+      <p>© Copyright Royal Wrist 2025 All Rights Reserved.</p>
+      <a href="form2.html" class="btn">Registerd</a>
+    </div>
+  </section>
+
+  <section class="features">
+    <div class="container">
+      <div class="feature">🏋️‍♂️ Professional Trainers</div>
+      <div class="feature">💪 Modern Equipment</div>
+      <div class="feature">🔥 24/7 Access</div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Royal Gym. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    ScrollReveal().reveal('.hero-content', { delay: 300, origin: 'bottom', distance: '50px' });
+    ScrollReveal().reveal('.feature', { interval: 200 });
+  </script>
+</body>
+</html>
+
+
+
+
+
+<!-- FOOTER -->
+  <header>
+    <div class="container">
+      <h1> Rolex Kids Watch</h1>
+      <nav>
+        <a href="Home.html">Home</a>
+        <a href="contect1.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="contact">
+    <div class="container">
+      <h2>Contact Us</h2>
+      <form>
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Royal Gym. All Rights Reserved.</p>
+  </footer>
+
+
+</body>
+</html>

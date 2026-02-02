@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+  body{
+    margin: 0;
+  }
+  
+.main {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            background-color: black;
+            padding: 10px 0;
+            margin-top: 0%;
+        }
+ .main a {
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+          
+        }
+
+        .main a:hover {
+
+            color: yellow;
+
+        }
+
+  body { 
+    font-family: sans-serif; background-color: #f4f7f6; 
+    /* margin-top: 5%; */
+}
+  
+  .faq-container { 
+    max-width: 600px; margin: auto; 
+}
+
+  /* Sawal ka box (Button) */
+  .faq-question {
+    background-color: #ffffff;
+    border: 2px solid #2c3e50;
+    border-radius: 8px;
+    color: #2c3e50;
+    cursor: pointer;
+    padding: 18px;
+    width: 100%;
+    text-align: left;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-top: 10px;
+    outline: none;
+  }
+
+  .active, .faq-question:hover {
+    background-color: #ecf0f1;
+  }
+
+  /* Jawab ka box (Shuru mein hidden rahega) */
+  .faq-answer {
+    padding: 0 18px;
+    background-color: white;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.2s ease-out;
+    border-radius: 0 0 8px 8px;
+  }
+
+  .faq-answer p {
+    padding: 15px 0;
+    color: #555;
+    line-height: 1.6;
+  }
+  .faq-container h2{
+    display: flex;
+    justify-content: center;
+  }
+.image img{
+width: 400px;
+height: 400px;
+margin-top: 1%
+}
+</style>
+</head>
+<body>
+
+<div class="main">
+        <a class="c" href="contect1.html">contact us: 03110341124</a>
+        <a href="Home.html">Home</a>
+        <a href="About us.html">About</a>
+        <a href="FAQs.html">FAQ's</a>
+        <!-- <a href="#Track your order">Track your order</a> -->
+        <a href="contect1.html">Contact</a>
+        <a href="form2.html">Login / Register</a>
+    </div>
+
+<div class="image">
+  <img src="https://i.pinimg.com/736x/d6/89/c2/d689c261fbe0a6e0ce0791a32941ff2c.jpg" alt="">
+  </div>
+
+<div class="faq-container">
+  <h2>Frequently Asked Questions</h2>
+<!-- 1 -->
+  <button class="faq-question">Kya aapki sabhi watches original hain?</button>
+  <div class="faq-answer">
+    <p>Ji haan, hum sirf 100% authentic aur original branded watches hi sell karte hain. Har watch ke saath uska official brand warranty card bhi milta hai.</p>
+  </div>
+<!-- 2 -->
+  <button class="faq-question">Order deliver hone mein kitna time lagta hai?</button>
+  <div class="faq-answer">
+    <p>Karachi cities mein hum 2-3 dino mein delivery kar dete hain. Baaki jagahon par 5-7 working days ka samay lag sakta hai.</p>
+  </div>
+<!-- 3 -->
+  <button class="faq-question">Kya main apna order return ya exchange kar sakta hoon?</button>
+  <div class="faq-answer">
+    <p>Bilkul! Agar aapko product pasand nahi aata, toh aap 7 dino ke andar use return ya exchange kar sakte hain.</p>
+  </div>
+<!-- 4 -->
+  <button class="faq-question"> Kya mujhe international warranty milegi?</button>
+  <div class="faq-answer">
+    <p>Bilkul! Aapko watch ke saath official brand warranty card milega, jise aap kisi bhi authorized service center par dikha kar service le sakte hain.</p>
+  </div>
+  <!-- 5 -->
+  <button class="faq-question"> Agar watch raste mein damage ho gayi toh?</button>
+  <div class="faq-answer">
+    <p>Delivery" guarantee dete hain. Agar watch damage halat mein milti hai, toh hum use bina kisi extra charge ke turant replace kar denge.</p>
+  </div>
+  <!-- 6 -->
+  <button class="faq-question"> Kya main Cash on Delivery (COD) par mangwa sakta hoon?</button>
+  <div class="faq-answer">
+    <p>Ji haan, hum pure Pakistan mein Cash on Delivery ki suvidha dete hain taaki aap be-fikaar hokar order kar sakein.</p>
+  </div>
+  <!-- 7 -->
+  <button class="faq-question"> Kya aapke paas 'First Copy' ya 'Replica' bhi milti hai?</button>
+  <div class="faq-answer">
+    <p>Nahi, hum sirf original brands mein deal karte hain. Hum replicas ya nakli watches nahi bechte.</p>
+  </div>
+</div>
+
+<script>
+  // Click karne par khulne aur band hone ka logic
+  var acc = document.getElementsByClassName("faq-question");
+  var i;
+
+  for (i = 0; i < acc.length; i++) {
+    acc[i].addEventListener("click", function() {
+      this.classList.toggle("active");
+      var panel = this.nextElementSibling;
+      if (panel.style.maxHeight) {
+        panel.style.maxHeight = null;
+      } else {
+        panel.style.maxHeight = panel.scrollHeight + "px";
+      } 
+    });
+  }
+</script>
+
+</body>
+</html>
